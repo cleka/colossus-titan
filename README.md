@@ -1,4 +1,17 @@
-# colossus-titan
+# colossus-titan (master)
+
+# Update 2027
+
+Note - as per beginning of 2027, I am experimenting with some new stuff.
+
+Those changes happen in branch **main**, branched off from **master** (state
+of last official public build, tag Public-Build-20160121) - or some temporary
+development branch.
+
+What you see here is the **master** branch which has a lot of experimental
+work; this branch will remain as it is.
+
+# Pre-2027 text
 
 Colossus is a Java implementation of the classic board game Titan. This
 project is the continuation of the Colossus project, hosted for many years on
